@@ -1,0 +1,10 @@
+[Unit]
+Description=Check public Bengaluru hackathon registrations
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B %h/lenassistant/public_hackathons.py
+TimeoutStartSec=2min
+UMask=0077
+NoNewPrivileges=yes
+Nice=10

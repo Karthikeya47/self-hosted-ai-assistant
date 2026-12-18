@@ -1,0 +1,10 @@
+[Unit]
+Description=Check public Bengaluru hackathons hourly
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

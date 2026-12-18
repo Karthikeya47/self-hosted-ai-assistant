@@ -1,0 +1,11 @@
+[Unit]
+Description=Check for new mail every five minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00
+OnStartupSec=30
+Persistent=true
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

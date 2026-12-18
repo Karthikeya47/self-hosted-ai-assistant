@@ -1,0 +1,10 @@
+[Unit]
+Description=Check both Gmail accounts and extract dates for Wrench
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B %h/lenassistant/inbox.py
+UMask=0077
+NoNewPrivileges=yes
+TimeoutStartSec=4min
+Nice=10

@@ -1,0 +1,14 @@
+[Unit]
+Description=Wrench private Telegram commands
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 -B %h/lenassistant/listener.py
+Restart=always
+RestartSec=15
+UMask=0077
+NoNewPrivileges=yes
+LimitCORE=0
+
+[Install]
+WantedBy=default.target

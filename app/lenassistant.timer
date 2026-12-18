@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the Lenovo assistant every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+Persistent=true
+AccuracySec=2s
+
+[Install]
+WantedBy=timers.target

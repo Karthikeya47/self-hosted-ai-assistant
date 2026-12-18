@@ -1,0 +1,9 @@
+[Unit]
+Description=Lenovo health checks, backup and reminder delivery
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -B %h/lenassistant/assistant.py tick
+UMask=0077
+NoNewPrivileges=yes
+TimeoutStartSec=120

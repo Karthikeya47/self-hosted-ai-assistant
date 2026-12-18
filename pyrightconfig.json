@@ -1,0 +1,6 @@
+{
+  "include": ["app", "examples"],
+  "extraPaths": ["app"],
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Linux"
+}
